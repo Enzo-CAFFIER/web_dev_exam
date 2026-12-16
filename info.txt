@@ -1,0 +1,29 @@
+
+Spécification	Beneteau Flyer 7 SUNdeck	Bavaria Cruiser 34
+Caractéristiques du bateau		
+Numéro d'immatriculation	Variable selon l'unité	Variable selon l'unité
+Marque	Beneteau	Bavaria Yachts
+Modèle	Flyer 7 SUNdeck	Cruiser 34
+Type de bateau	Bateau à moteur (Motorboat)	Voilier habitable (Sailing yacht)
+Première mise en service	Modèle au catalogue (neuf ou occasion)	Modèle au catalogue (neuf ou occasion)
+Configuration du pont	Sundeck (bain de soleil avant + petite cabine)	Cockpit arrière ouvert avec plateforme de bain
+Matériau de la coque	Polyester monolithique (GRP / fibre de verre)	Polyester (GRP / fibre de verre)
+Type de coque	Monocoque planante (technologie Air Step)	Monocoque à déplacement (quillard)
+Couleur principale	Blanc	Blanc
+Longueur de coque	6,13 m (7,20 m hors-tout)	9,75 m (9,99 m hors-tout)
+Tirant d'eau	0,40 m à 0,80 m	2,04 m (standard) ou 1,58 m (petit tirant d'eau)
+Largeur maximale	2,48 m	3,42 m
+Poids (déplacement lège)	1 735 kg (1 346 kg sans moteur)	5 298 kg (dont 1 363 kg de lest)
+Puissance max. autorisée	147 kW (200 ch)	20,6 kW (28 ch)
+Année / Millésime	En production (génération actuelle lancée en 2020)	En production (génération actuelle lancée en 2016)
+Catégorie et capacité max.	Catégorie C (8 pers.) / Catégorie D (9 pers.)	Catégorie A (6 pers.) / Catégorie B (10 pers.)
+Caractéristiques du moteur		
+Marque moteur	Suzuki, Mercury ou Yamaha (au choix)	Volvo Penta
+Modèle moteur	Ex. Suzuki DF200AP ou Mercury FourStroke 200	D1-20 (standard) ou D1-30 (option)
+Type de moteur	Hors-bord (Outboard)	In-board avec transmission Saildrive
+Puissance	Jusqu'à 147 kW (200 ch)	13,3 kW (18 ch) standard / 20,6 kW (28 ch) option
+Carburant	Essence (Petrol)	Diesel
+Données complémentaires		
+Réservoir carburant / eau	170 L / 50 L	135 L / 135 L
+Couchages / Cabines	1 cabine (2 couchages d'appoint)	2 ou 3 cabines (4 à 6 couchages)
+Prix indicatif	60 000 € – 85 000 € (neuf) / 36 000 € – 55 000 € (occasion)	150 000 € – 195 000 € (neuf) / 70 000 € – 130 000 € (occasion)

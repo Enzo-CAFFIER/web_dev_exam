@@ -1,6 +1,6 @@
 
 /* ==========================
-   1. BASE
+   GENERAL
 ========================== */
 
 * {
@@ -26,9 +26,10 @@ body {
     border-radius: 10px;
 }
 
-img {
-    max-width: 100%;
-    display: block;
+main {
+    max-width: 1400px;
+    margin: auto;
+    padding: 30px 40px;
 }
 
 h1, h2, h3 {
@@ -48,9 +49,8 @@ p {
     margin-bottom: 15px;
 }
 
-
 /* ==========================
-   2. NAVIGATION
+   NAVBAR
 ========================== */
 
 .navbar {
@@ -76,146 +76,15 @@ p {
 .nav-links a {
     color: white;
     text-decoration: none;
-    transition: color 0.3s;
+    transition: 0.3s;
 }
 
 .nav-links a:hover {
     color: #00bcd4;
 }
 
-
 /* ==========================
-   3. SECTIONS
-========================== */
-
-section {
-    padding: 60px 40px;
-}
-
-.container {
-    max-width: 1200px;
-    margin: auto;
-}
-
-
-/* ==========================
-   4. CARDS
-========================== */
-
-.cards-container {
-    display: flex;
-    justify-content: center;
-    align-items: flex-start;
-    gap: 20px;
-}
-
-.card {
-    width: 50%;
-    background-color: white;
-    padding: 20px;
-    border-radius: 10px;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
-}
-
-.card:hover {
-    transform: translateY(-5px);
-}
-
-
-/* ==========================
-   5. TABLEAU
-========================== */
-
-.specs-table {
-    width: 100%;
-    border-collapse: collapse;
-    margin-top: 15px;
-}
-
-.specs-table td {
-    padding: 12px;
-    border-bottom: 1px solid #ddd;
-}
-
-.specs-table td:first-child {
-    font-weight: bold;
-    width: 40%;
-}
-
-
-/* ==========================
-   6. CARROUSEL
-========================== */
-
-.carousel {
-    width: 100%;
-    overflow: hidden;
-}
-
-.carousel input {
-    display: none;
-}
-
-.carousel-images {
-    display: flex;
-    width: 300%;
-    transition: transform 0.4s ease;
-}
-
-.carousel-images img {
-    width: calc(100% / 3);
-    height: 400px;
-    object-fit: cover;
-    border-radius: 8px;
-}
-
-/* Défilement des images */
-
-#slide1:checked ~ .carousel-images {
-    transform: translateX(0);
-}
-
-#slide2:checked ~ .carousel-images {
-    transform: translateX(-33.333%);
-}
-
-#slide3:checked ~ .carousel-images {
-    transform: translateX(-66.666%);
-}
-
-/* Boutons du carrousel */
-
-.carousel-buttons {
-    display: flex;
-    justify-content: center;
-    gap: 15px;
-    margin-top: 15px;
-}
-
-.carousel-buttons label {
-    background-color: #222;
-    color: white;
-    padding: 8px 14px;
-    border-radius: 5px;
-    cursor: pointer;
-    transition: background-color 0.3s;
-}
-
-.carousel-buttons label:hover {
-    background-color: #007bff;
-}
-
-/* Bouton sélectionné */
-
-#slide1:checked ~ .carousel-buttons label[for="slide1"],
-#slide2:checked ~ .carousel-buttons label[for="slide2"],
-#slide3:checked ~ .carousel-buttons label[for="slide3"] {
-    background-color: #007bff;
-}
-
-
-/* ==========================
-   7. BOUTONS
+   BUTTONS
 ========================== */
 
 .btn {
@@ -226,7 +95,7 @@ section {
     border-radius: 5px;
     text-decoration: none;
     cursor: pointer;
-    transition: background-color 0.3s;
+    transition: 0.3s;
     margin-bottom: 25px;
 }
 
@@ -234,47 +103,254 @@ section {
     background-color: #0056b3;
 }
 
+.btn-submit {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #0056b3;
+}
 
 /* ==========================
-   8. FORMULAIRES
+   HOME PAGE
 ========================== */
+
+.home-intro {
+    text-align: center;
+    padding: 40px 20px 20px;
+}
+
+.home-intro p {
+    font-size: 18px;
+}
+
+.home-boats {
+    padding: 20px 40px 60px;
+}
+
+.home-boats h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Home cards */
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+.card-home {
+    width: 33.333%;
+    min-width: 0;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.card-home:hover {
+    transform: translateY(-5px);
+}
+
+.card-home > a:first-child {
+    display: block;
+}
+
+.card-home img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-body {
+    padding: 20px;
+    text-align: center;
+}
+
+.card-body h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.card-body p {
+    font-size: 18px;
+    font-weight: bold;
+    color: #007bff;
+}
+
+/* ==========================
+   BOAT DETAIL CARDS
+========================== */
+
+.card {
+    width: 50%;
+    min-width: 0;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    transition: 0.3s;
+}
+
+/* ==========================
+   SPECIFICATIONS TABLE
+========================== */
+
+.specs-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.specs-table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.specs-table td:first-child {
+    font-weight: bold;
+    color: #333;
+    width: 45%;
+}
+
+.specs-table td:last-child {
+    color: #666;
+}
+
+/* Table section titles */
+
+.specs-table tr:has(td:only-child) {
+    background-color: #eeeeee;
+    font-weight: bold;
+}
+
+.specs-table tr:first-child {
+    background-color: #222;
+}
+
+.specs-table tr:first-child td {
+    color: white;
+    font-weight: bold;
+}
+
+/* ==========================
+   BOAT IMAGE GALLERY
+========================== */
+
+.boat-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.boat-gallery a {
+    display: block;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.boat-gallery a:first-child {
+    grid-column: span 2;
+}
+
+.boat-gallery img {
+    display: block;
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.boat-gallery a:first-child img {
+    height: 300px;
+}
+
+.boat-gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* ==========================
+   CONTACT FORM
+========================== */
+
+.contact-form {
+    max-width: 700px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
 
 input, textarea, select {
     width: 100%;
     padding: 12px;
-    margin-bottom: 15px;
     border: 1px solid #ccc;
     border-radius: 5px;
     font-size: 16px;
+    font-family: Arial, sans-serif;
 }
 
-input:focus, textarea:focus {
+input:focus,
+textarea:focus,
+select:focus {
     outline: none;
     border-color: #007bff;
 }
 
+textarea {
+    resize: vertical;
+}
 
 /* ==========================
-   9. FOOTER
+   FOOTER
 ========================== */
 
 footer {
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  background-color: #222;
-  color: white;
-  text-align: center;
-  padding: 25px;
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
 }
 
-
 /* ==========================
-   10. RESPONSIVE MOBILE
+   RESPONSIVE DESIGN
 ========================== */
 
 @media screen and (max-width: 768px) {
+
+    main {
+        padding: 25px 15px;
+    }
+
+    /* Navbar */
 
     .navbar {
         flex-direction: column;
@@ -288,23 +364,56 @@ footer {
         gap: 15px;
     }
 
-    section {
-        padding: 35px 20px;
-    }
+    /* Titles */
 
     h1 {
         font-size: 28px;
     }
 
+    h2 {
+        font-size: 24px;
+    }
+
+    /* Home page */
+
+    .home-boats {
+        padding: 20px 15px 40px;
+    }
+
     .cards-container {
         flex-direction: column;
+        align-items: center;
     }
+
+    .card-home {
+        width: 100%;
+        max-width: 450px;
+    }
+
+    .card-home img {
+        height: 220px;
+    }
+
+    /* Boat detail page */
 
     .card {
         width: 100%;
     }
 
-    .carousel-images img {
-        height: 280px;
+    /* Gallery */
+
+    .boat-gallery img {
+        height: 120px;
     }
+
+    .boat-gallery a:first-child img {
+        height: 220px;
+    }
+
+    /* Contact form */
+
+    .contact-form {
+        padding: 20px;
+    }
+
 }

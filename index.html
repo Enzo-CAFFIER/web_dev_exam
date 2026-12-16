@@ -1,62 +1,107 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="style.css">
-  <title>Boat Dealer</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Boat Dealer</title>
 </head>
 
-
 <body>
-  <header>
-    <nav class="navbar">
-        <div class="logo">Boat dealer</div>
-            
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">Boat Dealer</div>
 
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
+
+        </nav>
+    </header>
+
+    <main>
         
-    </nav>
-  </header>
-  <main>
-    <p class="intro">Explore our range of new and pre-owned boats selected for performance, comfort,
+
+        <section class="home-intro">
+             <p class="intro">Explore our range of new and pre-owned boats selected for performance, comfort,
          and reliability. Compare features, view detailed specs, and contact our team directly 
          to learn more about any vessel in stock.</p>
-    <h2>Our Boats</h2>
-    <div class="cards-container">
-    <article class="card-home">
-        <a href="boat1.html"><img src="image/IMG_20261005_124833~2.jpg" alt="Terhi 475 Twin C picture"></a>
-        <body class="card-body">
-            <h3>Terhi 475 Twin C</h3>
-            <p>9 900€</p>
-        </body>
-    </article>
-    <article class="card-home">
-        <a href="boat2.html"><img src="image/Flyer_7.jpg" alt="Beneteau Flyer 7 SUNdeck picture"></a>
-        <body class="card-body">
-            <h3>Beneteau Flyer 7 SUNdeck</h3>
-            <p>50 000€</p>
-        </body>
-    </article>
-    <article class="card-home">
-        <a href="boat3.html"><img src="image/Bavaria-34.jpg" alt="Bavaria Yachts Cruiser 34 picture"></a>
-        <body class="card-body">
-            <h3>Bavaria Yachts Cruiser 34</h3>
-            <p>120 000€</p>
-        </body>
-    </article>
-    </div>
+        </section>
 
+        <section class="home-boats">
 
+            <h2>Our Boats</h2>
 
-  </main>
+            <div class="cards-container">
 
-  <footer>
-    <p>&copy; 2026</p>
-  </footer>
+                <!-- BOAT 1 -->
+                <article class="card-home">
+
+                    <a href="boats/boat1.html">
+                        <img src="image/475-Twin-C_front-view.jpg"
+                             alt="Terhi 475 Twin C">
+                    </a>
+
+                    <div class="card-body">
+                        <h3>Terhi 475 Twin C</h3>
+                        <p>9 900€</p>
+                        <a href="boats/boat1.html" class="btn">
+                            View Boat
+                        </a>
+                    </div>
+
+                </article>
+
+                <!-- BOAT 2 -->
+                <article class="card-home">
+
+                    <a href="boats/boat2.html">
+                        <img src="image/Flyer_7.jpg"
+                             alt="Beneteau Flyer 7 SUNdeck">
+                    </a>
+
+                    <div class="card-body">
+                        <h3>Beneteau Flyer 7 SUNdeck</h3>
+                        <p>50 000€</p>
+                        <a href="boats/boat2.html" class="btn">
+                            View Boat
+                        </a>
+                    </div>
+
+                </article>
+
+                <!-- BOAT 3 -->
+                <article class="card-home">
+
+                    <a href="boats/boat3.html">
+                        <img src="image/Bavaria-34.jpg"
+                             alt="Bavaria Yachts Cruiser 34">
+                    </a>
+
+                    <div class="card-body">
+                        <h3>Bavaria Yachts Cruiser 34</h3>
+                        <p>120 000€</p>
+                        <a href="boats/boat3.html" class="btn">
+                            View Boat
+                        </a>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026</p>
+    </footer>
 
 </body>
 </html>
