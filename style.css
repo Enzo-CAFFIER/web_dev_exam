@@ -156,5 +156,11 @@ footer {
     h1 {
         font-size: 28px;
     }
+    .cards-container {
+        flex-direction: column;
+    }
 
+    .card {
+        width: 100%;
+    }
 }
