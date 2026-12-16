@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Boat Dealer</title>
+</head>
+
+
+<body>
+  <header>
+    <nav class="navbar">
+        <div class="logo">Boat dealer</div>
+            
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Contact form</h2>
+    <p>Here is a form for you to contact us about specific inquiries</p>
+    <form action="#" method="POST" class="contact-form">
+  <!-- Name : Required -->
+  <div class="form-group">
+    <label for="name">Name *</label>
+    <input type="text" id="name" name="name" required>
+  </div>
+
+  <!-- Email Address : Required, validate email format -->
+  <div class="form-group">
+    <label for="email">Email Address *</label>
+    <input type="email" id="email" name="email" required>
+  </div>
+
+  <!-- Phone Number : Optional -->
+  <div class="form-group">
+    <label for="phone">Phone Number</label>
+    <input type="tel" id="phone" name="phone">
+  </div>
+
+  <!-- Boat of Interest : Dropdown containing all three boats -->
+  <div class="form-group">
+    <label for="boat">Boat of Interest</label>
+    <select id="boat" name="boat">
+      <option value="">-- Select a boat --</option>
+      <option value="boat1">Boat 1</option>
+      <option value="boat2">Boat 2</option>
+      <option value="boat3">Boat 3</option>
+    </select>
+  </div>
+
+  <!-- Message : Required multi-line text field -->
+  <div class="form-group">
+    <label for="message">Message *</label>
+    <textarea id="message" name="message" rows="5" required></textarea>
+  </div>
+
+  <!-- Submit : Form submission button -->
+  <button type="submit" class="btn-submit">Submit</button>
+</form>
+  </main>
+
+
+
+</body>
+<footer>
+  <p>&copy; 2026</p>
+</footer>
+</html>
