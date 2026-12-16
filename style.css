@@ -1,3 +1,8 @@
+
+/* ==========================
+   1. BASE
+========================== */
+
 * {
     margin: 0;
     padding: 0;
@@ -33,6 +38,11 @@ p {
     margin-bottom: 15px;
 }
 
+
+/* ==========================
+   2. NAVIGATION
+========================== */
+
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -63,6 +73,11 @@ p {
     color: #00bcd4;
 }
 
+
+/* ==========================
+   3. SECTIONS
+========================== */
+
 section {
     padding: 60px 40px;
 }
@@ -71,6 +86,11 @@ section {
     max-width: 1200px;
     margin: auto;
 }
+
+
+/* ==========================
+   4. CARDS
+========================== */
 
 .cards-container {
     display: flex;
@@ -91,12 +111,10 @@ section {
     transform: translateY(-5px);
 }
 
-.card img {
-    width: 100%;
-    height: 500px;
-    object-fit: cover;
-    border-radius: 8px;
-}
+
+/* ==========================
+   5. TABLEAU
+========================== */
 
 .specs-table {
     width: 100%;
@@ -114,30 +132,48 @@ section {
     width: 40%;
 }
 
+
+/* ==========================
+   6. CARROUSEL
+========================== */
+
 .carousel {
     width: 100%;
     overflow: hidden;
 }
 
-.carousel-images {
-    display: flex;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    scroll-behavior: smooth;
-    scrollbar-width: none;
-}
-
-.carousel-images::-webkit-scrollbar {
+.carousel input {
     display: none;
 }
 
+.carousel-images {
+    display: flex;
+    width: 300%;
+    transition: transform 0.4s ease;
+}
+
 .carousel-images img {
-    min-width: 100%;
+    width: calc(100% / 3);
     height: 400px;
     object-fit: cover;
-    scroll-snap-align: start;
     border-radius: 8px;
 }
+
+/* Défilement des images */
+
+#slide1:checked ~ .carousel-images {
+    transform: translateX(0);
+}
+
+#slide2:checked ~ .carousel-images {
+    transform: translateX(-33.333%);
+}
+
+#slide3:checked ~ .carousel-images {
+    transform: translateX(-66.666%);
+}
+
+/* Boutons du carrousel */
 
 .carousel-buttons {
     display: flex;
@@ -146,24 +182,37 @@ section {
     margin-top: 15px;
 }
 
-.carousel-buttons a {
+.carousel-buttons label {
     background-color: #222;
     color: white;
-    text-decoration: none;
     padding: 8px 14px;
     border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
 }
 
-.carousel-buttons a:hover {
+.carousel-buttons label:hover {
     background-color: #007bff;
 }
+
+/* Bouton sélectionné */
+
+#slide1:checked ~ .carousel-buttons label[for="slide1"],
+#slide2:checked ~ .carousel-buttons label[for="slide2"],
+#slide3:checked ~ .carousel-buttons label[for="slide3"] {
+    background-color: #007bff;
+}
+
+
+/* ==========================
+   7. BOUTONS
+========================== */
 
 .btn {
     display: inline-block;
     background-color: #007bff;
     color: white;
     padding: 10px 20px;
-    border: none;
     border-radius: 5px;
     text-decoration: none;
     cursor: pointer;
@@ -173,6 +222,11 @@ section {
 .btn:hover {
     background-color: #0056b3;
 }
+
+
+/* ==========================
+   8. FORMULAIRES
+========================== */
 
 input, textarea, select {
     width: 100%;
@@ -188,12 +242,22 @@ input:focus, textarea:focus {
     border-color: #007bff;
 }
 
+
+/* ==========================
+   9. FOOTER
+========================== */
+
 footer {
     background-color: #222;
     color: white;
     text-align: center;
     padding: 25px;
 }
+
+
+/* ==========================
+   10. RESPONSIVE MOBILE
+========================== */
 
 @media screen and (max-width: 768px) {
 
@@ -223,5 +287,9 @@ footer {
 
     .card {
         width: 100%;
+    }
+
+    .carousel-images img {
+        height: 280px;
     }
 }
