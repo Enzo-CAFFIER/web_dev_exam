@@ -93,6 +93,27 @@ p {
     margin-bottom: 15px;
 }
 
+.specs-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.specs-table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.specs-table td:first-child {
+    font-weight: bold;
+    color: #333;
+    width: 40%;
+}
+
+.specs-table td:last-child {
+    color: #666;
+}
+
 .btn {
     display: inline-block;
     background-color: #007bff;
