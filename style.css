@@ -1,8 +1,3 @@
-
-/* ==========================
-   GENERAL
-========================== */
-
 * {
     margin: 0;
     padding: 0;
@@ -49,10 +44,6 @@ p {
     margin-bottom: 15px;
 }
 
-/* ==========================
-   NAVBAR
-========================== */
-
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -82,10 +73,6 @@ p {
 .nav-links a:hover {
     color: #00bcd4;
 }
-
-/* ==========================
-   BUTTONS
-========================== */
 
 .btn {
     display: inline-block;
@@ -117,10 +104,6 @@ p {
 .btn-submit:hover {
     background-color: #0056b3;
 }
-
-/* ==========================
-   HOME PAGE
-========================== */
 
 .home-intro {
     text-align: center;
@@ -190,10 +173,6 @@ p {
     color: #007bff;
 }
 
-/* ==========================
-   BOAT DETAIL CARDS
-========================== */
-
 .card {
     width: 50%;
     min-width: 0;
@@ -207,10 +186,6 @@ p {
     transform: translateY(-3px);
     transition: 0.3s;
 }
-
-/* ==========================
-   SPECIFICATIONS TABLE
-========================== */
 
 .specs-table {
     width: 100%;
@@ -248,10 +223,6 @@ p {
     font-weight: bold;
 }
 
-/* ==========================
-   BOAT IMAGE GALLERY
-========================== */
-
 .boat-gallery {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -284,10 +255,6 @@ p {
 .boat-gallery img:hover {
     transform: scale(1.05);
 }
-
-/* ==========================
-   CONTACT FORM
-========================== */
 
 .contact-form {
     max-width: 700px;
@@ -328,10 +295,6 @@ textarea {
     resize: vertical;
 }
 
-/* ==========================
-   FOOTER
-========================== */
-
 footer {
     background-color: #222;
     color: white;
@@ -339,10 +302,6 @@ footer {
     padding: 25px;
     margin-top: 40px;
 }
-
-/* ==========================
-   RESPONSIVE DESIGN
-========================== */
 
 @media screen and (max-width: 768px) {
 
