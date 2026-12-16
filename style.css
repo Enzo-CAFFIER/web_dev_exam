@@ -217,6 +217,7 @@ section {
     text-decoration: none;
     cursor: pointer;
     transition: background-color 0.3s;
+    margin-bottom: 25px;
 }
 
 .btn:hover {
